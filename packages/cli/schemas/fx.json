@@ -1,0 +1,5 @@
+{
+	"$id": "https://schemas.crafter.run/bcrp-cli/fx-result.json",
+	"type": "object",
+	"required": ["ok", "dryRun", "status", "pair", "kind", "side", "seriesCode", "latest"]
+}

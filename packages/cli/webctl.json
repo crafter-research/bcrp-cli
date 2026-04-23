@@ -1,0 +1,272 @@
+{
+	"meta": {
+		"siteName": "www-bcrp-gob-pe",
+		"displayName": "www-bcrp-gob-pe",
+		"sourceUrl": "https://www.bcrp.gob.pe/",
+		"irVersion": "0.1.0"
+	},
+	"provenance": {
+		"generatedAt": "1776907355",
+		"technique": "http",
+		"classifierBucket": "HttpOnly",
+		"probeDurationSec": 0
+	},
+	"operations": [
+		{
+			"commandPath": ["root"],
+			"summary": "Root endpoint",
+			"description": "Root endpoint",
+			"operationKind": "read",
+			"transport": {
+				"kind": "http",
+				"endpointIndex": 0
+			},
+			"extractor": {
+				"type": "list",
+				"itemPattern": {
+					"strategy": "css",
+					"cssSelector": "li:has(> a)",
+					"axRole": null,
+					"axNamePattern": null
+				},
+				"fields": [
+					{
+						"name": "title",
+						"fieldType": "text",
+						"source": {
+							"from": "css",
+							"selector": "img",
+							"attribute": "alt"
+						}
+					},
+					{
+						"name": "url",
+						"fieldType": "url",
+						"source": {
+							"from": "css",
+							"selector": "a",
+							"attribute": "href"
+						}
+					},
+					{
+						"name": "imageUrl",
+						"fieldType": "url",
+						"source": {
+							"from": "css",
+							"selector": "img",
+							"attribute": "src"
+						}
+					}
+				],
+				"pagination": null
+			}
+		},
+		{
+			"commandPath": ["en"],
+			"summary": "en",
+			"description": "en",
+			"operationKind": "read",
+			"transport": {
+				"kind": "http",
+				"endpointIndex": 1
+			},
+			"extractor": {
+				"type": "list",
+				"itemPattern": {
+					"strategy": "css",
+					"cssSelector": "li:has(> a)",
+					"axRole": null,
+					"axNamePattern": null
+				},
+				"fields": [
+					{
+						"name": "title",
+						"fieldType": "text",
+						"source": {
+							"from": "css",
+							"selector": "img",
+							"attribute": "alt"
+						}
+					},
+					{
+						"name": "url",
+						"fieldType": "url",
+						"source": {
+							"from": "css",
+							"selector": "a",
+							"attribute": "href"
+						}
+					},
+					{
+						"name": "imageUrl",
+						"fieldType": "url",
+						"source": {
+							"from": "css",
+							"selector": "img",
+							"attribute": "src"
+						}
+					}
+				],
+				"pagination": null
+			}
+		},
+		{
+			"commandPath": ["es"],
+			"summary": "es",
+			"description": "es",
+			"operationKind": "read",
+			"transport": {
+				"kind": "http",
+				"endpointIndex": 2
+			},
+			"extractor": {
+				"type": "list",
+				"itemPattern": {
+					"strategy": "css",
+					"cssSelector": "li:has(> a)",
+					"axRole": null,
+					"axNamePattern": null
+				},
+				"fields": [
+					{
+						"name": "title",
+						"fieldType": "text",
+						"source": {
+							"from": "css",
+							"selector": "img",
+							"attribute": "alt"
+						}
+					},
+					{
+						"name": "url",
+						"fieldType": "url",
+						"source": {
+							"from": "css",
+							"selector": "a",
+							"attribute": "href"
+						}
+					},
+					{
+						"name": "imageSource",
+						"fieldType": "url",
+						"source": {
+							"from": "css",
+							"selector": "img",
+							"attribute": "src"
+						}
+					}
+				],
+				"pagination": null
+			}
+		},
+		{
+			"commandPath": ["j", "collect"],
+			"summary": "j collect",
+			"description": "j collect",
+			"operationKind": "write",
+			"transport": {
+				"kind": "http",
+				"endpointIndex": 3
+			},
+			"extractor": {
+				"type": "list",
+				"itemPattern": {
+					"strategy": "css",
+					"cssSelector": "li:has(> a)",
+					"axRole": null,
+					"axNamePattern": null
+				},
+				"fields": [
+					{
+						"name": "title",
+						"fieldType": "text",
+						"source": {
+							"from": "css",
+							"selector": "img",
+							"attribute": "alt"
+						}
+					},
+					{
+						"name": "url",
+						"fieldType": "url",
+						"source": {
+							"from": "css",
+							"selector": "a",
+							"attribute": "href"
+						}
+					},
+					{
+						"name": "imageSource",
+						"fieldType": "url",
+						"source": {
+							"from": "css",
+							"selector": "img",
+							"attribute": "src"
+						}
+					}
+				],
+				"pagination": null
+			}
+		},
+		{
+			"commandPath": ["thhad-thou-macd-lady-he-thirst-bree-feare-it-ent"],
+			"summary": "thhad thou macd lady he thirst bree feare it ent",
+			"description": "thhad thou macd lady he thirst bree feare it ent",
+			"operationKind": "write",
+			"transport": {
+				"kind": "http",
+				"endpointIndex": 4
+			}
+		}
+	],
+	"http": {
+		"endpoints": [
+			{
+				"namespace": ["root"],
+				"method": "GET",
+				"path": "/",
+				"description": "Root endpoint",
+				"operationKind": "read",
+				"sampleRequestContentType": null,
+				"sampleResponseContentType": "text/html; charset=utf-8"
+			},
+			{
+				"namespace": ["en"],
+				"method": "GET",
+				"path": "/en/",
+				"description": "en",
+				"operationKind": "read",
+				"sampleRequestContentType": null,
+				"sampleResponseContentType": "text/html; charset=utf-8"
+			},
+			{
+				"namespace": ["es"],
+				"method": "GET",
+				"path": "/es",
+				"description": "es",
+				"operationKind": "read",
+				"sampleRequestContentType": null,
+				"sampleResponseContentType": "application/octet-stream"
+			},
+			{
+				"namespace": ["j", "collect"],
+				"method": "POST",
+				"path": "/j/collect?v={v}&_v={_v}&a={a}&t={t}&_s={_s}&dl={dl}&ul={ul}&sr={sr}&vp={vp}&_u={_u}&jid={jid}&gjid={gjid}&cid={cid}&tid={tid}&_gid={_gid}&_slc={_slc}&gtm={gtm}&gcd={gcd}&dma={dma}&tag_exp={tag_exp}&z={z}",
+				"description": "j collect",
+				"operationKind": "write",
+				"sampleRequestContentType": "text/plain",
+				"sampleResponseContentType": "text/plain"
+			},
+			{
+				"namespace": ["thhad-thou-macd-lady-he-thirst-bree-feare-it-ent"],
+				"method": "POST",
+				"path": "/thhad-thou-Macd-Lady-He-thirst-bree-feare-it-Ent?d={d}",
+				"description": "thhad thou macd lady he thirst bree feare it ent",
+				"operationKind": "write",
+				"sampleRequestContentType": "text/plain; charset=utf-8",
+				"sampleResponseContentType": "application/json"
+			}
+		]
+	},
+	"ax": null
+}

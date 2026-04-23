@@ -1,0 +1,5 @@
+{
+	"$id": "https://schemas.crafter.run/bcrp-cli/series-result.json",
+	"type": "object",
+	"required": ["ok", "dryRun", "status", "request", "series", "provenance", "meta"]
+}

@@ -1,0 +1,5 @@
+{
+	"$id": "https://schemas.crafter.run/bcrp-cli/error.json",
+	"type": "object",
+	"required": ["ok", "error"]
+}

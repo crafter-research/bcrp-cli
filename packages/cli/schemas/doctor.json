@@ -1,0 +1,5 @@
+{
+	"$id": "https://schemas.crafter.run/bcrp-cli/doctor-result.json",
+	"type": "object",
+	"required": ["ok", "status", "checks", "meta"]
+}

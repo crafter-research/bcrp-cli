@@ -1,0 +1,5 @@
+{
+	"$id": "https://schemas.crafter.run/bcrp-cli/inflation-result.json",
+	"type": "object",
+	"required": ["ok", "dryRun", "status", "indicator", "seriesCode", "latest", "provenance"]
+}
