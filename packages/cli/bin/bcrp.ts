@@ -62,6 +62,10 @@ if (process.argv.length <= 2) {
 		program.parse();
 	} catch (error) {
 		if (error instanceof CommanderError) {
+			if (error.code === "commander.helpDisplayed" || error.code === "commander.version") {
+				process.exitCode = error.exitCode;
+				process.exit(error.exitCode);
+			}
 			const exitCode = error.code.startsWith("commander.") ? 2 : error.exitCode;
 			const payload = {
 				ok: false,
