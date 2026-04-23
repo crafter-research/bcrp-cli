@@ -41,9 +41,7 @@ export function mountHelp(program: Command, version: string): void {
 			const lines: string[] = [];
 
 			if (cmd === program) {
-				if (process.stdout.isTTY && !process.env.NO_COLOR) {
-					printBanner(version);
-				}
+				printBanner(version, true);
 			}
 
 			lines.push(color.bold("USAGE"));
