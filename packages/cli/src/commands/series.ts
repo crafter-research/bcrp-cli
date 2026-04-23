@@ -40,6 +40,15 @@ function createSeriesGetCommand(): Command {
 		.option("--latest", "Fetch latest available values")
 		.option("--format <format>", "normalized, raw-json, raw-csv, raw-xml", "normalized")
 		.option("--frequency <frequency>", "daily, monthly, quarterly, annual, auto", "auto")
+		.addHelpText(
+			"after",
+			`
+Examples:
+  bcrp-cli series get PD04638PD --from 2026-04-01 --to 2026-04-22 --json
+  bcrp-cli series get PD04637PD-PD04638PD --from 2026-04-01 --to 2026-04-22 --output ndjson
+  bcrp-cli series get PN01288PM --from 2021-01 --to 2021-12 --dry-run --json
+`,
+		)
 		.action(async (codes: string[], options, command) => {
 			const flags = commandFlags(command);
 			try {

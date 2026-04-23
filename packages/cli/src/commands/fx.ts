@@ -34,6 +34,15 @@ function createUsdCommand(): Command {
 		.option("--to <period>", "End period")
 		.option("--kind <kind>", "interbank, nominal, close, average", "interbank")
 		.option("--side <side>", "buy, sell, mid, auto", "auto")
+		.addHelpText(
+			"after",
+			`
+Examples:
+  bcrp-cli fx usd --side sell --latest --json
+  bcrp-cli fx usd --side buy --from 2026-04-01 --to 2026-04-22 --output table
+  bcrp-cli fx usd --side sell --latest --dry-run --json
+`,
+		)
 		.action(async (options, command) => {
 			const flags = commandFlags(command);
 			try {

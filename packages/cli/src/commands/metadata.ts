@@ -33,6 +33,15 @@ function createSearchCommand(): Command {
 		.option("--category <name>", "Category filter")
 		.option("--limit <n>", "Maximum rows", "20")
 		.option("--refresh", "Download fresh metadata")
+		.addHelpText(
+			"after",
+			`
+Examples:
+  bcrp-cli metadata search inflacion --frequency monthly --limit 5 --json
+  bcrp-cli metadata search PD04638PD --limit 2 --output table
+  bcrp-cli metadata search tipo cambio --category "Tipo de cambio" --dry-run --json
+`,
+		)
 		.action(async (query: string | undefined, options, command) => {
 			const flags = commandFlags(command);
 			try {

@@ -30,6 +30,15 @@ function createLatestCommand(): Command {
 		.option("--indicator <indicator>", "headline, core, expectations, cpi", "headline")
 		.option("--from <period>", "Start period")
 		.option("--to <period>", "End period")
+		.addHelpText(
+			"after",
+			`
+Examples:
+  bcrp-cli inflation latest --indicator headline --json
+  bcrp-cli inflation latest --indicator cpi --from 2024-10 --output table
+  bcrp-cli inflation latest --indicator expectations --dry-run --json
+`,
+		)
 		.action(async (options, command) => {
 			const flags = commandFlags(command);
 			try {
